@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Document Verification</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header><span class="mark" aria-hidden="true">✓</span><strong>Document Verification</strong></header>
+  <main>
+    <h1>Verify a document</h1>
+    <div class="layout">
+      <section class="panel" aria-labelledby="upload-title">
+        <h2 id="upload-title">Upload</h2>
+        <p>Identity card or one-page rental agreement.</p>
+        <form id="upload">
+          <label class="pick" for="file">
+            <span>Choose an image</span>
+            <small>JPEG, PNG or TIFF · up to 12 MB</small>
+          </label>
+          <input id="file" name="file" type="file" accept=".jpg,.jpeg,.png,.tif,.tiff" required>
+          <button id="submit" type="submit">Start verification</button>
+        </form>
+        <img id="preview" alt="Uploaded document preview" hidden>
+      </section>
+      <section class="panel" aria-labelledby="progress-title">
+        <h2 id="progress-title">Pipeline progress</h2>
+        <p id="status" role="status">Waiting for an upload.</p>
+        <ol id="progress">
+          <li data-stage="intake">Intake</li>
+          <li data-stage="classification">Classification</li>
+          <li data-stage="preprocessing">Scan cleanup</li>
+          <li data-stage="extraction">Field extraction</li>
+          <li data-stage="validation">Validation</li>
+          <li data-stage="review">Reviewer decision</li>
+        </ol>
+        <details id="audit-panel" hidden>
+          <summary>Audit history</summary>
+          <ol id="audit"></ol>
+        </details>
+      </section>
+    </div>
+    <section id="review" class="panel" aria-labelledby="review-title" hidden>
+      <h2 id="review-title">Review extracted fields</h2>
+      <p id="document-type"></p>
+      <table>
+        <thead><tr><th scope="col">Field</th><th scope="col">Extracted value</th><th scope="col">Confidence</th><th scope="col">Validation</th></tr></thead>
+        <tbody id="fields"></tbody>
+      </table>
+      <div id="actions">
+        <button id="approve" type="button">Approve</button>
+        <button id="reject" class="secondary" type="button">Reject</button>
+      </div>
+      <p id="decision" role="status"></p>
+    </section>
+    <noscript>Enable JavaScript for live progress and review.</noscript>
+  </main>
+</body>
+</html>

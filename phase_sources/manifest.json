@@ -1,0 +1,37 @@
+{
+  "catalogue_phase": {
+    "base_commit": "056ac93060f5d9950601410bfa7605efa3cb6e8f",
+    "snapshot_sha256": {
+      "pyproject.toml": "24151683a4a83ee84c2710ea1fe8aa05af61bdc0724cc09eb58d008ebaa8f0be",
+      "__init__.py": "f938df70076aabb9e5b55292b75d2b5304df37dcb3dcb081c968bc9eb24ae042",
+      "database.py": "44d73235c260dc38abf716ba0b970484246ee68c966b229439410deee3112b76",
+      "image_catalogue.py": "5aa5b8031765c710ae3c896356e2af2bb761169ca24b711732afd5b7cb471b45",
+      "main.py": "a7c5221eede9f283875b098664e6c8577688d4e6cfa4767867058aafc82a6076",
+      "schema.sql": "3b99ed3af0065b9e1a4b82b44cc6b06570452ec2ead90181cad36149031af1f9"
+    }
+  },
+  "scanner_phase": {
+    "base_commit": "eefe4a52b21997b56d4f07669fdd5a95e1c3483d",
+    "snapshot_sha256": {
+      "pyproject.toml": "3175492870520ec2d15543f1975ab73494c2b0e1e325f720d893d061e773fc3b",
+      "__init__.py": "a31ed86bd2863b4c41514dc8532bfbb5ecddd21c08a2d20705e04da62ed1c5bc",
+      "app.py": "499b0f389e131bb23ee5d4b03cb6ee6305e066395e5e9cfe70c292c6d77c1118",
+      "main.py": "51902935df5da1f6bd50bbae631ac20467afe856c05a2b09298a48c81cf5c724"
+    }
+  },
+  "extractor_phase": {
+    "base_commit": "4be99949b4b7e965fe125d253da34eff1a45e727",
+    "snapshot_sha256": {
+      "pyproject.toml": "1633a33d453d173d84c3ac2c01fc53422b8448bc8f461de86fb2b45b7023aee1",
+      "__init__.py": "882e48bfda28ce27d650f38209f0d4452ca7c6cd1128eb57f00ceb91d5210d25",
+      "app.py": "ad317fd73c0b0d9a9c2621c892c2afe95cc068b8f4f456ec8f3923051fbf3ad1",
+      "main.py": "792d7bd1b69951964f9792783c0630708d3f034f497a10bc9a9bd26071bc7d88",
+      "clean.py": "95cd8026cf70e3af242aea9b1963b9dca2feb7b7f41858980fcedd13bedcaa2d",
+      "detection.py": "b7644469f893227ad4b42b5f4236fd221c02a448e98a73251829d5b345c23fda",
+      "ocr.py": "4e2e955155f6d202971edb300d2e11bbabdf6c7599f9208ca110ed50d607eb41",
+      "parse.py": "35cf48b992547cdd84bab02b390f82bd749476a74a8e0f9dda90c6cbc7e984d6",
+      "trace_logging.py": "30a7265fb59afe20373952a43eef3ef150aa8f32181ef71c2418b89e7790fc2b",
+      "DocScanner_Deskew.py": "63d7fa160542598434678903801bce94b4d5cd538b5041ab20ec81fe907bccc7"
+    }
+  }
+}

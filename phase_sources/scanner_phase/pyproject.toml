@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scanner-phase"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["scanner_phase"]
+package-dir = { scanner_phase = "." }
+
+[tool.setuptools.package-data]
+"scanner_phase" = ["schema.sql"]

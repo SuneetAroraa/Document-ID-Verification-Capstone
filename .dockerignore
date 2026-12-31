@@ -1,0 +1,9 @@
+**
+!requirements.txt
+!verification/
+!verification/**
+!phase_sources/
+!phase_sources/**
+**/__pycache__
+**/build
+**/*.egg-info

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extractor-phase"
+version = "0.1.0"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["extractor_phase"]
+package-dir = { extractor_phase = "." }
+
+[tool.setuptools.package-data]
+"extractor_phase" = ["schema.sql"]
